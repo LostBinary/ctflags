@@ -1,0 +1,12 @@
+EXPLORATOR
+Al darle la vuelta a la hoja, descubrís que también contiene texto en la otra cara, aunque su contenido sigue sin resultar comprensible.
+
+Junto a la nota se adjunta además un fichero con extensión .pyc. Quizá pueda resultar útil para avanzar en la investigación.
+
+Analiza la información disponible y recupera el mensaje que se encuentra en la otra cara de la hoja.
+
+Datos extra:
+
+Se proporciona una pequeña ayuda para comenzar el reto.
+uncompyle6 es una herramienta que permite descompilar bytecode de Python.
+El resultado será el fichero original, que necesitarás para resolver la prueba.

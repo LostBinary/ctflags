@@ -1,0 +1,7 @@
+Tras hablar con el director del instituto, os autoriza a acceder al contenido del disco. Al revisarlo, encontráis un archivo pcap.
+
+“¿Qué es un pcap?”, os preguntáis. No está del todo claro, así que toca investigar.
+
+Al analizar los datos, parece que parte de la información está codificada en hexadecimal, pero no resulta evidente cómo recomponer las piezas que forman cada petición.
+
+Además, el fichero contiene una gran cantidad de ruido de navegación que complica el análisis.

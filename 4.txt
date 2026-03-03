@@ -1,0 +1,5 @@
+Contexto El profesor de historia ha sido engañado y se han robado datos de su carpeta personal.
+
+Evidencia / Artefactos Se proporciona una captura del tráfico de red realizada durante el ataque.
+
+Objetivo Analizar el tráfico de red para identificar qué datos fueron sustraídos de la carpeta personal.
